@@ -1,0 +1,47 @@
+{
+  "name": "html-webp-plugin",
+  "version": "1.0.4",
+  "description": "Webpack plugin that converts <img> tags in HTML into <picture> with WebP support.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node -e \"console.log('HtmlWebpPlugin ready')\"",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "webpack",
+    "plugin",
+    "webp",
+    "html",
+    "picture",
+    "image",
+    "optimization"
+  ],
+  "author": {
+    "name": "汪骏",
+    "email": "your-email@example.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wj100/html-webp-plugin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wj100/html-webp-plugin/issues"
+  },
+  "homepage": "https://github.com/wj100/html-webp-plugin#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "peerDependencies": {
+    "webpack": "^4.0.0 || ^5.0.0"
+  },
+  "dependencies": {
+    "glob": "^7.2.3"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
+
